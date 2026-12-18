@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sapio · Design instrucional e adoção de tecnologia</title>
+<link rel="alternate" hreflang="pt-BR" href="index.html"><link rel="alternate" hreflang="es" href="es.html"><link rel="alternate" hreflang="en" href="en.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&amp;family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}body{margin:0;background:#0E0E0E}section[id]{scroll-margin-top:0}.mmenu:not(.open){display:none !important}
+a{color:#0E0E0E}a:hover{color:#FF004D}
+.serif{font-family:"Dream Avenue","Bodoni Moda",Georgia,serif;font-weight:400}
+h1,h2{text-wrap:balance}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.btn-dark:hover{background:#2B2B2B !important;color:#FFFFFF !important}
+.btn-line:hover{border-color:#0E0E0E !important;color:#0E0E0E !important}
+.steps>div:nth-child(1){margin-top:120px}.steps>div:nth-child(2){margin-top:80px}.steps>div:nth-child(3){margin-top:40px}.steps>div{border-bottom-left-radius:0 !important;border-bottom-right-radius:0 !important}
+.show-sm{display:none !important}
+.foot{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px}
+@media (max-width:720px){.lang-btn{border-color:transparent !important;padding:0 6px !important;gap:4px !important;height:44px !important;margin-right:-6px}.lang-btn .lang-code{display:none}.lang-btn svg:first-of-type{width:22px;height:15px}.head{display:grid !important;grid-template-columns:1fr auto 1fr;gap:8px !important}.head-left{display:contents !important}.burger{justify-self:start;transform:translateY(6px)}.head-logo{justify-self:center}.head-right{justify-self:end;transform:translateY(6px)}.hero{padding-top:40px !important}.about{flex-direction:column !important;align-items:stretch !important;gap:20px !important}.about-text{display:contents !important}.about-label{order:1}.about-name{order:2}.about-photo{order:3;width:100% !important;height:auto !important;flex:none !important}.about-text>*{order:4}.about-text>.about-label{order:1}.about-text>.about-name{order:2}.show-sm{display:flex !important}.hero-title{font-size:36px !important;line-height:1.1 !important}.hero-sub{font-size:17px !important;line-height:1.6 !important}h1,h2,h3,p{width:auto !important;max-width:100% !important}section{padding-top:64px !important;padding-bottom:64px !important}#sobre img{width:100% !important;height:auto !important;flex-basis:auto !important}#topo>.wrap>p:first-child{font-size:11px !important;letter-spacing:0.08em !important}.steps>div{margin-top:0 !important}.wrap{padding:0 20px}.hide-sm{display:none !important}.foot{grid-template-columns:1fr;justify-items:center;text-align:center}.foot>*{justify-self:center !important}}
+</style>
+</head>
+<body>
+<div style="font-family: Montserrat, system-ui, sans-serif; color: #0E0E0E; background: #FFFFFF; width: 100%; min-height: 100vh; display: flex; flex-direction: column">
+
+<header style="border-bottom: 1px solid #D9D9D9">
+<div class="wrap head" style="display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 80px">
+<div class="head-left" style="display: flex; align-items: center; gap: 8px"><button type="button" class="show-sm burger" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" style="width: 44px; height: 44px; align-items: center; justify-content: center; background: none; border: none; padding: 0; margin-left: -10px; cursor: pointer"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0E0E0E" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button><a class="head-logo" href="#topo" aria-label="Sapio, início" style="display: flex; align-items: center"><img src="img/logo-preto.png" alt="SAPIO" style="height: 40px; width: auto; display: block"></a></div>
+<nav aria-label="Principal" class="hide-sm" style="display: flex; gap: 32px; font-size: 15px; font-weight: 500">
+<a href="#como" style="text-decoration: none">Como trabalhamos</a>
+<a href="#servicos" style="text-decoration: none">Serviços</a>
+<a href="#sobre" style="text-decoration: none">Sobre</a>
+<a href="#contato" style="text-decoration: none">Contato</a>
+</nav>
+<div class="head-right" style="display: flex; align-items: center; gap: 12px">
+<a href="#contato" class="btn-dark hide-sm" style="background: #0E0E0E; color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 600; padding: 12px 20px; border-radius: 4px; white-space: nowrap">Agendar uma conversa</a>
+<div style="position: relative">
+<button type="button" class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Idioma: Português" style="display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 12px; background: #FFFFFF; border: 1px solid #D9D9D9; border-radius: 4px; cursor: pointer; font-family: inherit; font-size: 14px; font-weight: 600; color: #0E0E0E"><svg aria-hidden="true" width="22" height="15" viewBox="0 0 20 14" style="display: block; border-radius: 2px; box-shadow: 0 0 0 1px #D9D9D9; flex: none"><rect width="20" height="14" fill="#009C3B"></rect><path d="M10 2L18 7L10 12L2 7Z" fill="#FFDF00"></path><circle cx="10" cy="7" r="2.8" fill="#002776"></circle></svg><span class="lang-code">PT</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#6B6B6B" stroke-width="2"><path d="M6 9l6 6 6-6"></path></svg></button>
+<ul id="langMenu" hidden role="listbox" aria-label="Escolha o idioma" style="position: absolute; right: 0; top: 52px; z-index: 20; list-style: none; margin: 0; padding: 6px; background: #FFFFFF; border: 1px solid #D9D9D9; border-radius: 8px; box-shadow: 0 8px 24px rgba(14,14,14,0.12); min-width: 180px">
+<li><a href="index.html" role="option" aria-selected="true" style="text-decoration: none; box-sizing: border-box; display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 0 12px; background: #F5F5F5; border: none; border-radius: 6px; cursor: pointer; font-family: inherit; font-size: 15px; color: #0E0E0E; text-align: left"><svg aria-hidden="true" width="22" height="15" viewBox="0 0 20 14" style="display: block; border-radius: 2px; box-shadow: 0 0 0 1px #D9D9D9; flex: none"><rect width="20" height="14" fill="#009C3B"></rect><path d="M10 2L18 7L10 12L2 7Z" fill="#FFDF00"></path><circle cx="10" cy="7" r="2.8" fill="#002776"></circle></svg><span>Português</span></a></li>
+<li><a href="es.html" role="option" aria-selected="false" style="text-decoration: none; box-sizing: border-box; display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 0 12px; background: #FFFFFF; border: none; border-radius: 6px; cursor: pointer; font-family: inherit; font-size: 15px; color: #0E0E0E; text-align: left"><svg aria-hidden="true" width="22" height="15" viewBox="0 0 20 14" style="display: block; border-radius: 2px; box-shadow: 0 0 0 1px #D9D9D9; flex: none"><rect width="20" height="14" fill="#C60B1E"></rect><rect y="3.5" width="20" height="7" fill="#FFC400"></rect></svg><span>Español</span></a></li>
+<li><a href="en.html" role="option" aria-selected="false" style="text-decoration: none; box-sizing: border-box; display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 0 12px; background: #FFFFFF; border: none; border-radius: 6px; cursor: pointer; font-family: inherit; font-size: 15px; color: #0E0E0E; text-align: left"><svg aria-hidden="true" width="22" height="15" viewBox="0 0 20 14" style="display: block; border-radius: 2px; box-shadow: 0 0 0 1px #D9D9D9; flex: none"><rect width="20" height="14" fill="#FFFFFF"></rect><path d="M0 0h20v1.08H0zM0 2.15h20v1.08H0zM0 4.31h20v1.08H0zM0 6.46h20v1.08H0zM0 8.62h20v1.08H0zM0 10.77h20v1.08H0zM0 12.92h20V14H0z" fill="#B22234"></path><rect width="8.5" height="7.54" fill="#3C3B6E"></rect></svg><span>English</span></a></li>
+
+</ul>
+</div>
+</div>
+</div>
+
+<nav id="mobileMenu" aria-label="Menu" class="show-sm mmenu" style="flex-direction: column; background: #FFFFFF; border-top: 1px solid #D9D9D9"><a href="#como" style="text-decoration: none; display: flex; align-items: center; min-height: 48px; padding: 0 20px; font-size: 17px; font-weight: 500; border-top: 1px solid #EDEDED">Como trabalhamos</a><a href="#servicos" style="text-decoration: none; display: flex; align-items: center; min-height: 48px; padding: 0 20px; font-size: 17px; font-weight: 500; border-top: 1px solid #EDEDED">Serviços</a><a href="#sobre" style="text-decoration: none; display: flex; align-items: center; min-height: 48px; padding: 0 20px; font-size: 17px; font-weight: 500; border-top: 1px solid #EDEDED">Sobre</a><a href="#contato" style="text-decoration: none; display: flex; align-items: center; min-height: 48px; padding: 0 20px; font-size: 17px; font-weight: 500; border-top: 1px solid #EDEDED">Contato</a></nav>
+</header>
+
+<section id="topo" class="hero" style="padding: 120px 0 88px">
+<div class="wrap" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px">
+<p class="hide-sm" style="margin: 0; display: inline-flex; align-items: center; gap: 10px; border: 1px solid #D9D9D9; padding: 8px 16px; border-radius: 999px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; color: #6B6B6B">
+<svg aria-hidden="true" width="14" height="14" viewBox="0 0 64 64"><path d="M32 0L42.1823 21.8177L64 32L42.1823 42.1823L32 64L21.8177 42.1823L0 32L21.8177 21.8177L32 0Z" fill="#FF004D"></path></svg>
+TREINAMENTOS · ADOÇÃO DE TECNOLOGIA · DESIGN INSTRUCIONAL</p>
+<h1 class="serif hero-title" style="margin: 0; font-size: clamp(44px, 6.5vw, 84px); line-height: 1.05; max-width: 1040px; width: 996px">Tecnologia só transforma quando as pessoas <i><span style="color: #FF004D">aprendem</span> </i>a usar</h1>
+<p class="hero-sub" style="margin: 0; font-size: 20px; line-height: 1.6; color: #6B6B6B; max-width: 620px; width: 570px">Criamos treinamentos, trilhas e programas de adoção para a sua equipe usar a IA e tecnologia com eficiência e com resultados que o negócio consegue medir.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; padding-top: 8px">
+<a href="#contato" class="btn-dark" style="background: #0E0E0E; color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 600; padding: 16px 28px; border-radius: 4px">Agendar uma conversa</a>
+<a href="#servicos" class="btn-line hide-sm" style="border: 1px solid #D9D9D9; color: #0E0E0E; text-decoration: none; font-size: 16px; font-weight: 600; padding: 15px 28px; border-radius: 4px">Ver serviços</a>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
+<p style="margin: 0; font-size: 14px; color: #6B6B6B">Treinamentos em português, espanhol e inglês</p>
+<div style="display: flex; gap: 10px; justify-content: center"><svg role="img" aria-label="Português" width="30" height="21" viewBox="0 0 20 14" style="display: inline-block; vertical-align: -2px; border-radius: 2px; box-shadow: 0 0 0 1px #D9D9D9;"><rect width="30" height="21" fill="#009C3B"></rect><path d="M10 2L18 7L10 12L2 7Z" fill="#FFDF00"></path><circle cx="10" cy="7" r="2.8" fill="#002776"></circle></svg><svg role="img" aria-label="Espanhol" width="30" height="21" viewBox="0 0 20 14" style="display: inline-block; vertical-align: -2px; border-radius: 2px; box-shadow: 0 0 0 1px #D9D9D9;"><rect width="30" height="21" fill="#C60B1E"></rect><rect y="3.5" width="20" height="7" fill="#FFC400"></rect></svg><svg role="img" aria-label="Inglês" width="30" height="21" viewBox="0 0 20 14" style="display: inline-block; vertical-align: -2px; border-radius: 2px; box-shadow: 0 0 0 1px #D9D9D9;"><rect width="30" height="21" fill="#FFFFFF"></rect><path d="M0 0h20v1.08H0zM0 2.15h20v1.08H0zM0 4.31h20v1.08H0zM0 6.46h20v1.08H0zM0 8.62h20v1.08H0zM0 10.77h20v1.08H0zM0 12.92h20V14H0z" fill="#B22234"></path><rect width="8.5" height="7.54" fill="#3C3B6E"></rect></svg></div>
+</div>
+</div>
+</section>
+
+
+
+<section id="como" style="padding: 96px 0; background: #0E0E0E; color: #FFFFFF">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; color: #A6A6A6">COMO TRABALHAMOS</p>
+<h2 class="serif" style="margin: 0; font-size: clamp(36px, 5vw, 56px); line-height: 1.1; max-width: 760px">Quatro etapas, um <span style="color: #FF004D"><i>objetivo</i></span>: uso real</h2>
+</div>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px">
+<li style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #4D4D4D; padding-top: 24px">
+<span class="serif" style="font-size: 40px; color: #A6A6A6">01</span>
+<h3 style="margin: 0; font-size: 20px; font-weight: 600">Análise</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A6A6A6">Entendemos seu negócio, o que trava hoje e definimos as expectativas.</p>
+</li>
+<li style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #4D4D4D; padding-top: 24px">
+<span class="serif" style="font-size: 40px; color: #A6A6A6">02</span>
+<h3 style="margin: 0; font-size: 20px; font-weight: 600">Desenvolvimento</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A6A6A6">Criamos a jornada, os materiais e a comunicação, no formato que cabe na rotina da equipe.</p>
+</li>
+<li style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #4D4D4D; padding-top: 24px">
+<span class="serif" style="font-size: 40px; color: #A6A6A6">03</span>
+<h3 style="margin: 0; font-size: 20px; font-weight: 600">Implementação</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A6A6A6">Conduzimos os treinamentos e acompanhamos as dúvidas de perto nas primeiras semanas.</p>
+</li>
+<li style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #FF004D; padding-top: 24px">
+<span class="serif" style="font-size: 40px; color: #FF004D">04</span>
+<h3 style="margin: 0; font-size: 20px; font-weight: 600">Avaliação</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A6A6A6">Mostramos com dados o que mudou e onde ajustar para o próximo ciclo.</p>
+</li>
+</ol>
+</div>
+</section>
+
+<section aria-label="Como medimos o impacto" style="padding: 112px 0 120px; background: #F5F5F5">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; color: #6B6B6B">COMO MEDIMOS O IMPACTO</p>
+<h2 class="serif" style="margin: 0; font-size: clamp(36px, 5vw, 56px); line-height: 1.1; max-width: 760px">Do treinamento ao <span style="color: #FF004D"><i>resultado</i></span></h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #6B6B6B; max-width: 600px">Seguimos o modelo Kirkpatrick: quatro níveis que vão do primeiro dia de treinamento ao impacto no negócio.</p>
+</div>
+<div class="steps" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; border-bottom: 1px solid #D9D9D9; padding-bottom: 0">
+<div style="background: #FFFFFF; border: 1px solid #D9D9D9; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; color: #6B6B6B">NÍVEL 1</p>
+<p class="serif" style="margin: 0; font-size: 26px">Reação</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #6B6B6B">Como o time avalia o que foi entregue a eles.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #D9D9D9; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; color: #6B6B6B">NÍVEL 2</p>
+<p class="serif" style="margin: 0; font-size: 26px">Aprendizado</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #6B6B6B">O quanto entenderam do que foi ensinado.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #D9D9D9; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; color: #6B6B6B">NÍVEL 3</p>
+<p class="serif" style="margin: 0; font-size: 26px">Adoção</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #6B6B6B">A ferramenta realmente entrou na rotina.</p>
+</div>
+<div style="background: #0E0E0E; border: 1px solid #0E0E0E; border-radius: 8px; color: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; color: #A6A6A6; display: flex; align-items: center; gap: 8px">NÍVEL 4 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 64 64"><path d="M32 0L42.1823 21.8177L64 32L42.1823 42.1823L32 64L21.8177 42.1823L0 32L21.8177 21.8177L32 0Z" fill="#FF004D"></path></svg></p>
+<p class="serif" style="margin: 0; font-size: 26px">Resultados</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #A6A6A6">Realmente fez diferença no negócio?</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="servicos" style="padding: 96px 0; background: #0E0E0E; color: #FFFFFF">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; color: #A6A6A6">SERVIÇOS</p>
+<h2 class="serif" style="margin: 0; font-size: clamp(36px, 5vw, 56px); line-height: 1.1; max-width: 760px">Sua equipe pronta para cada <span style="color: #FF004D"><i>mudança</i></span></h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<div style="padding: 32px; border: 1px solid #2E2E2E; border-radius: 8px; background: #1A1A1A; display: flex; flex-direction: column; gap: 14px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.5"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"></path><circle cx="12" cy="12" r="4"></circle></svg>
+<h3 style="margin: 0; font-size: 20px; font-weight: 600">Adoção de tecnologia</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A6A6A6">Implantação de ferramentas Microsoft, IA generativa e outras com treinamento, suporte e comunicação até virar processo.</p>
+</div>
+<div style="padding: 32px; border: 1px solid #2E2E2E; border-radius: 8px; background: #1A1A1A; display: flex; flex-direction: column; gap: 14px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.5"><path d="M4 18c2-4 5-6 8-6s6 2 8 6"></path><circle cx="12" cy="7" r="3"></circle></svg>
+<h3 style="margin: 0; font-size: 20px; font-weight: 600">Treinamentos ao vivo, mão na massa</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A6A6A6">Sessões ao vivo ou gravadas, em português, espanhol e/ou inglês, para equipes no Brasil, LATAM ou globais.</p>
+</div>
+<div style="padding: 32px; border: 1px solid #2E2E2E; border-radius: 8px; background: #1A1A1A; display: flex; flex-direction: column; gap: 14px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.5"><path d="M4 5h16v14H4z"></path><path d="M8 9h8M8 13h5"></path></svg>
+<h3 style="margin: 0; font-size: 20px; font-weight: 600">Design instrucional</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A6A6A6">Criação personalizada de cursos, trilhas, materiais e guias com objetivos claros e linguagem simples, pensados para quem vai aprender.</p>
+</div>
+<div style="padding: 32px; border: 1px solid #2E2E2E; border-radius: 8px; background: #1A1A1A; display: flex; flex-direction: column; gap: 14px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.5"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg>
+<h3 style="margin: 0; font-size: 20px; font-weight: 600">Métricas de aprendizagem</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A6A6A6">Avaliação no modelo Kirkpatrick, KPIs e painéis em Power BI para mostrar o que mudou de fato.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="sobre" style="padding: 96px 0">
+<div class="wrap about" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<img class="about-photo" src="img/laryssa.jpg" alt="Laryssa Matos" style="flex: 1 1 320px; min-width: 0; width: 291px; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 12px; height: 478px; object-position: 39.1013% 50%">
+<div class="about-text" style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p class="about-label" style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; color: #6B6B6B">QUEM ESTÁ POR TRÁS</p>
+<h2 class="serif about-name" style="margin: 0; font-size: clamp(36px, 4.5vw, 52px); line-height: 1.1"><i>Laryssa Matos</i></h2>
+
+<p style="margin: 0; font-size: 18px; line-height: 1.7; color: #3A3A3A">Uma educadora que fala a língua dos negócios. Ela já treinou equipes de operações da Meta, desenhou processos para a incorporação de novos colaboradores em uma startup de EdTech, e conduziu a adoção de tecnologia em uma gigante da indústria farmacêutica, capacitando colaboradores de diversas áreas para o uso de ferramentas.<br><br>Agora, ela também leva essa experiência também para pequenas e médias empresas, simplificando ferramentas para quem vai usar no dia a dia.</p>
+
+<p style="margin: 0; font-size: 18px; line-height: 1.7; color: #3A3A3A">"Já vi muita ferramenta boa ser comprada e esquecida, investimento em inovação que virou despesa, só porque ninguém capacitou a equipe para usar. A Sapio está aqui para mudar isso."</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; padding-top: 4px; color: var(--cinza-texto, #6b6b6b)">
+<span style="border: 1px solid #D9D9D9; border-radius: 6px; padding: 8px 14px; font-size: 14px">Learning &amp; Tech Adoption</span>
+<span style="border: 1px solid #D9D9D9; border-radius: 6px; padding: 8px 14px; font-size: 14px">IA generativa</span>
+<span style="border: 1px solid #D9D9D9; border-radius: 6px; padding: 8px 14px; font-size: 14px">Microsoft 365</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contato" style="padding: 112px 0; background: #0E0E0E; color: #FFFFFF; flex: 1 0 auto; display: flex; align-items: center">
+<div class="wrap" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px">
+<svg aria-hidden="true" width="48" height="48" viewBox="0 0 64 64"><path d="M32 0L42.1823 21.8177L64 32L42.1823 42.1823L32 64L21.8177 42.1823L0 32L21.8177 21.8177L32 0Z" fill="#FF004D"></path></svg>
+<h2 class="serif" style="margin: 0; font-size: clamp(40px, 6vw, 72px); line-height: 1.05; max-width: 900px">Vamos fazer a sua equipe <span style="color: #FF004D"><i>usar de verdade</i></span>?</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #A6A6A6; max-width: 600px">Conte para nós o que sua equipe precisa. Em 30 minutos, definimos juntos o próximo passo.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center">
+<a href="https://wa.me/5511974134748?text=Ol%C3%A1%2C%20Laryssa!%20Quero%20agendar%20uma%20conversa%20sobre%20treinamento%20para%20a%20minha%20equipe." style="display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; width: 270px; max-width: 100%; height: 56px; text-decoration: none; font-size: 16px; font-weight: 600; border-radius: 4px; background: #FFFFFF; color: #0E0E0E">Agendar uma conversa</a>
+<a href="https://wa.me/5511974134748?text=Ol%C3%A1%2C%20Laryssa!%20Vim%20pelo%20site%20da%20Sapio%20e%20quero%20conversar%20sobre%20treinamento%20para%20a%20minha%20equipe." style="display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; width: 270px; max-width: 100%; height: 56px; text-decoration: none; font-size: 16px; font-weight: 600; border-radius: 4px; border: 1px solid #4D4D4D; color: #FFFFFF">Chamar no WhatsApp</a>
+</div>
+</div>
+</section>
+
+<footer style="background: #0E0E0E; color: #A6A6A6; border-top: 1px solid #2E2E2E">
+<div class="wrap foot" style="padding-top: 32px; padding-bottom: 32px; font-size: 14px">
+<img src="img/logo-branco.png" alt="SAPIO" style="height: 36px; width: auto; display: block; justify-self: start">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 4px; line-height: 1.5">
+<p style="margin: 0">Sapio Treinamentos e Projetos Instrucionais · CNPJ 37.457.085/0001-41</p>
+<p style="margin: 0">Av. Paulista, 726, Sala 1202 — Bela Vista, São Paulo/SP, CEP 01310-910</p>
+<p style="margin: 0">Todos os direitos reservados.</p>
+</div>
+<div style="justify-self: end; display: flex; gap: 12px; align-items: center"><a href="https://www.linkedin.com/in/laryssamatos/" aria-label="LinkedIn da Laryssa Matos" style="display: flex"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><rect width="24" height="24" rx="4" fill="#0A66C2"></rect><path d="M7 10h2.6v7.5H7zM8.3 6.2a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM11.2 10h2.5v1.1c.4-.7 1.3-1.3 2.6-1.3 2.4 0 2.9 1.5 2.9 3.5v4.2h-2.6v-3.7c0-.9 0-2-1.3-2s-1.5 1-1.5 2v3.7h-2.6z" fill="#FFFFFF"></path></svg></a><a href="https://wa.me/5511974134748?text=Ol%C3%A1%2C%20Laryssa!%20Vim%20pelo%20site%20da%20Sapio%20e%20quero%20conversar%20sobre%20treinamento%20para%20a%20minha%20equipe." aria-label="WhatsApp da Sapio" style="display: flex"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><rect width="24" height="24" rx="4" fill="#25D366"></rect><path d="M12 5.5a6.5 6.5 0 0 0-5.6 9.8L5.5 18.5l3.3-.9A6.5 6.5 0 1 0 12 5.5z" fill="none" stroke="#FFFFFF" stroke-width="1.4"></path><path d="M9.6 9.2c.2-.4.5-.4.7-.4h.4c.1 0 .3 0 .4.3l.6 1.4c0 .1 0 .3-.1.4l-.4.5c-.1.1-.1.3 0 .4.5.9 1.2 1.5 2.1 2 .1.1.3.1.4 0l.5-.6c.1-.1.3-.2.4-.1l1.4.7c.2.1.2.2.2.3 0 .4-.2 1-.7 1.3-.5.3-1.2.4-2.4-.1-1.6-.7-2.8-2.1-3.3-3.2-.5-1-.4-1.6-.2-2z" fill="#FFFFFF"></path></svg></a></div>
+</div>
+</footer>
+
+</div>
+<script>
+(function(){var lb=document.getElementById('langBtn'),lm=document.getElementById('langMenu'),mb=document.getElementById('menuBtn'),mm=document.getElementById('mobileMenu');
+function setLang(o){lm.hidden=!o;lb.setAttribute('aria-expanded',o)}
+function setMenu(o){mm.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)}
+lb.addEventListener('click',function(e){e.stopPropagation();setLang(lm.hidden);setMenu(false)});
+mb.addEventListener('click',function(e){e.stopPropagation();setMenu(!mm.classList.contains('open'));setLang(false)});
+mm.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+document.addEventListener('click',function(e){if(!lm.contains(e.target))setLang(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){setLang(false);setMenu(false)}});
+})();
+</script>
+</body>
+</html>
