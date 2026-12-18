@@ -59,7 +59,7 @@ h1,h2{text-wrap:balance}
 <a href="#contato" style="text-decoration: none">Contacto</a>
 </nav>
 <div class="head-right" style="display: flex; align-items: center; gap: 12px">
-<a href="#contato" class="btn-dark hide-sm" style="background: #0E0E0E; color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 600; padding: 12px 20px; border-radius: 4px; white-space: nowrap">Agendar una conversación</a>
+<a href="contacto.html" class="btn-dark hide-sm" style="background: #0E0E0E; color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 600; padding: 12px 20px; border-radius: 4px; white-space: nowrap">Agendar una conversación</a>
 <div style="position: relative">
 <button type="button" class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Idioma: Español" style="display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 12px; background: #FFFFFF; border: 1px solid #D9D9D9; border-radius: 4px; cursor: pointer; font-family: inherit; font-size: 14px; font-weight: 600; color: #0E0E0E"><svg aria-hidden="true" width="22" height="15" viewBox="0 0 20 14" style="display: block; border-radius: 2px; box-shadow: 0 0 0 1px #D9D9D9; flex: none"><rect width="20" height="14" fill="#C60B1E"></rect><rect y="3.5" width="20" height="7" fill="#FFC400"></rect></svg><span class="lang-code">ES</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#6B6B6B" stroke-width="2"><path d="M6 9l6 6 6-6"></path></svg></button>
 <ul id="langMenu" hidden role="listbox" aria-label="Elige el idioma" style="position: absolute; right: 0; top: 52px; z-index: 20; list-style: none; margin: 0; padding: 6px; background: #FFFFFF; border: 1px solid #D9D9D9; border-radius: 8px; box-shadow: 0 8px 24px rgba(14,14,14,0.12); min-width: 180px">
@@ -83,7 +83,7 @@ CAPACITACIONES · ADOPCIÓN DE TECNOLOGÍA · DISEÑO INSTRUCCIONAL</p>
 <h1 class="serif hero-title" style="margin: 0; font-size: clamp(44px, 6.5vw, 84px); line-height: 1.05; max-width: 1040px; width: 884px">La tecnología solo transforma cuando las personas <i><span style="color: #FF004D">aprenden</span> </i>a usarla</h1>
 <p class="hero-sub" style="margin: 0; font-size: 20px; line-height: 1.6; color: #6B6B6B; max-width: 620px; width: 614px">Creamos capacitaciones, rutas de aprendizaje y programas de adopción para que tu equipo use la IA y la tecnología con eficiencia y con resultados que el negocio puede medir.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; padding-top: 8px">
-<a href="#contato" class="btn-dark" style="background: #0E0E0E; color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 600; padding: 16px 28px; border-radius: 4px">Agendar una conversación</a>
+<a href="contacto.html" class="btn-dark" style="background: #0E0E0E; color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 600; padding: 16px 28px; border-radius: 4px">Agendar una conversación</a>
 <a href="#servicos" class="btn-line hide-sm" style="border: 1px solid #D9D9D9; color: #0E0E0E; text-decoration: none; font-size: 16px; font-weight: 600; padding: 15px 28px; border-radius: 4px">Ver servicios</a>
 </div>
 <div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
@@ -213,21 +213,10 @@ CAPACITACIONES · ADOPCIÓN DE TECNOLOGÍA · DISEÑO INSTRUCCIONAL</p>
 <svg aria-hidden="true" width="48" height="48" viewBox="0 0 64 64"><path d="M32 0L42.1823 21.8177L64 32L42.1823 42.1823L32 64L21.8177 42.1823L0 32L21.8177 21.8177L32 0Z" fill="#FF004D"></path></svg>
 <h2 class="serif" style="margin: 0; font-size: clamp(40px, 6vw, 72px); line-height: 1.05; max-width: 900px">¿Listos para que tu equipo <span style="color: #FF004D"><i>use la tecnología de verdad</i></span>?</h2>
 <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #A6A6A6; max-width: 600px">Cuéntanos qué necesita tu equipo. En 30 minutos definimos juntos el siguiente paso.</p>
-<form id="leadForm" class="lf" novalidate>
-<div data-f="name"><label class="t" for="lf-name">Nombre / Empresa</label><input id="lf-name" name="name" type="text" autocomplete="name" required></div>
-<div data-f="email"><label class="t" for="lf-email">Correo electrónico</label><input id="lf-email" name="email" type="email" autocomplete="email" required></div>
-<div data-f="wpp"><label class="t" for="lf-wpp">WhatsApp</label><input id="lf-wpp" name="wpp" type="tel" autocomplete="tel" placeholder="+52 55 1234 5678" required></div>
-<fieldset data-f="people"><legend>¿Cuántas personas serán capacitadas?</legend><div class="chips"><label><input type="radio" name="people" value="Hasta 15" required><span>Hasta 15</span></label><label><input type="radio" name="people" value="16 a 50"><span>16 a 50</span></label><label><input type="radio" name="people" value="51 a 200"><span>51 a 200</span></label><label><input type="radio" name="people" value="Más de 200"><span>Más de 200</span></label></div></fieldset>
-<fieldset data-f="mode"><legend>Modalidad</legend><div class="chips"><label><input type="radio" name="mode" value="En línea" required><span>En línea</span></label><label><input type="radio" name="mode" value="Presencial"><span>Presencial</span></label></div></fieldset>
-<fieldset data-f="where" id="lf-whereBox" hidden><legend>¿Dónde?</legend><div class="chips"><label><input type="radio" name="where" value="São Paulo y región" required><span>São Paulo y región</span></label><label><input type="radio" name="where" value="Otra ciudad o país"><span>Otra ciudad o país</span></label></div>
-<input id="lf-other" name="other" type="text" placeholder="¿Qué ciudad/país?" aria-label="¿Qué ciudad/país?" hidden style="margin-top:8px"></fieldset>
-<fieldset data-f="need"><legend>¿Qué necesitas?</legend><div class="chips col"><label><input type="radio" name="need" value="IA generativa (ChatGPT, Copilot, Claude, etc.)" required><span>IA generativa (ChatGPT, Copilot, Claude, etc.)</span></label><label><input type="radio" name="need" value="Microsoft 365 (Outlook, Teams, Excel, etc.)"><span>Microsoft 365 (Outlook, Teams, Excel, etc.)</span></label><label><input type="radio" name="need" value="Implementación o adopción de una nueva herramienta (CRM, sistemas internos, etc.)"><span>Implementación o adopción de una nueva herramienta (CRM, sistemas internos, etc.)</span></label><label><input type="radio" name="need" value="Aún no lo sé, quiero conversar"><span>Aún no lo sé, quiero conversar</span></label></div></fieldset>
-<fieldset data-f="urg"><legend>¿Cuál es tu nivel de urgencia?</legend><div class="chips"><label><input type="radio" name="urg" value="Urgente (este mes)" required><span>Urgente (este mes)</span></label><label><input type="radio" name="urg" value="En los próximos 3 meses"><span>En los próximos 3 meses</span></label><label><input type="radio" name="urg" value="Flexible"><span>Flexible</span></label></div></fieldset>
-<label class="consent" data-f="consent"><input type="checkbox" name="consent" required><span>Acepto que Sapio use estos datos para contactarme sobre mi solicitud.</span></label>
-<p class="err" id="lf-err" role="alert" hidden>Completa los campos resaltados.</p>
-<button type="submit">Quiero conversar</button>
-</form>
-<p class="lf-alt">¿Prefieres ir directo? <a href="https://wa.me/5511974134748?text=%C2%A1Hola%2C%20Laryssa!%20Vengo%20del%20sitio%20de%20Sapio%20y%20quiero%20conversar%20sobre%20capacitaci%C3%B3n%20para%20mi%20equipo.">Escribir por WhatsApp</a></p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center">
+<a href="contacto.html" style="display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; width: 270px; max-width: 100%; height: 56px; text-decoration: none; font-size: 16px; font-weight: 600; border-radius: 4px; background: #FFFFFF; color: #0E0E0E">Agendar una conversación</a>
+<a href="https://wa.me/5511974134748?text=%C2%A1Hola%2C%20Laryssa!%20Vengo%20del%20sitio%20de%20Sapio%20y%20quiero%20conversar%20sobre%20capacitaci%C3%B3n%20para%20mi%20equipo." style="display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; width: 270px; max-width: 100%; height: 56px; text-decoration: none; font-size: 16px; font-weight: 600; border-radius: 4px; border: 1px solid #4D4D4D; color: #FFFFFF">Escribir por WhatsApp</a>
+</div>
 </div>
 </section>
 

@@ -59,7 +59,7 @@ h1,h2{text-wrap:balance}
 <a href="#contato" style="text-decoration: none">Contact</a>
 </nav>
 <div class="head-right" style="display: flex; align-items: center; gap: 12px">
-<a href="#contato" class="btn-dark hide-sm" style="background: #0E0E0E; color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 600; padding: 12px 20px; border-radius: 4px; white-space: nowrap">Book a call</a>
+<a href="contact.html" class="btn-dark hide-sm" style="background: #0E0E0E; color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 600; padding: 12px 20px; border-radius: 4px; white-space: nowrap">Book a call</a>
 <div style="position: relative">
 <button type="button" class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Language: English" style="display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 12px; background: #FFFFFF; border: 1px solid #D9D9D9; border-radius: 4px; cursor: pointer; font-family: inherit; font-size: 14px; font-weight: 600; color: #0E0E0E"><svg aria-hidden="true" width="22" height="15" viewBox="0 0 20 14" style="display: block; border-radius: 2px; box-shadow: 0 0 0 1px #D9D9D9; flex: none"><rect width="20" height="14" fill="#FFFFFF"></rect><path d="M0 0h20v1.08H0zM0 2.15h20v1.08H0zM0 4.31h20v1.08H0zM0 6.46h20v1.08H0zM0 8.62h20v1.08H0zM0 10.77h20v1.08H0zM0 12.92h20V14H0z" fill="#B22234"></path><rect width="8.5" height="7.54" fill="#3C3B6E"></rect></svg><span class="lang-code">EN</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#6B6B6B" stroke-width="2"><path d="M6 9l6 6 6-6"></path></svg></button>
 <ul id="langMenu" hidden role="listbox" aria-label="Choose a language" style="position: absolute; right: 0; top: 52px; z-index: 20; list-style: none; margin: 0; padding: 6px; background: #FFFFFF; border: 1px solid #D9D9D9; border-radius: 8px; box-shadow: 0 8px 24px rgba(14,14,14,0.12); min-width: 180px">
@@ -83,7 +83,7 @@ h1,h2{text-wrap:balance}
 <h1 class="serif hero-title" style="margin: 0; font-size: clamp(44px, 6.5vw, 84px); line-height: 1.05; max-width: 1040px; width: 996px">Technology only transforms when people <i><span style="color: #FF004D">learn</span> </i>how to use it</h1>
 <p class="hero-sub" style="margin: 0; font-size: 20px; line-height: 1.6; color: #6B6B6B; max-width: 620px; width: 747px">We create training, learning paths and adoption programs so your team uses AI and technology efficiently, with results the business can measure.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; padding-top: 8px">
-<a href="#contato" class="btn-dark" style="background: #0E0E0E; color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 600; padding: 16px 28px; border-radius: 4px">Book a call</a>
+<a href="contact.html" class="btn-dark" style="background: #0E0E0E; color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 600; padding: 16px 28px; border-radius: 4px">Book a call</a>
 <a href="#servicos" class="btn-line hide-sm" style="border: 1px solid #D9D9D9; color: #0E0E0E; text-decoration: none; font-size: 16px; font-weight: 600; padding: 15px 28px; border-radius: 4px">See services</a>
 </div>
 <div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
@@ -213,21 +213,10 @@ h1,h2{text-wrap:balance}
 <svg aria-hidden="true" width="48" height="48" viewBox="0 0 64 64"><path d="M32 0L42.1823 21.8177L64 32L42.1823 42.1823L32 64L21.8177 42.1823L0 32L21.8177 21.8177L32 0Z" fill="#FF004D"></path></svg>
 <h2 class="serif" style="margin: 0; font-size: clamp(40px, 6vw, 72px); line-height: 1.05; max-width: 900px">Ready to get your team <span style="color: #FF004D"><i>really using technology</i></span>?</h2>
 <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #A6A6A6; max-width: 600px">Tell us what your team needs. In 30 minutes, we will map out the next step together.</p>
-<form id="leadForm" class="lf" novalidate>
-<div data-f="name"><label class="t" for="lf-name">Name / Company</label><input id="lf-name" name="name" type="text" autocomplete="name" required></div>
-<div data-f="email"><label class="t" for="lf-email">Email</label><input id="lf-email" name="email" type="email" autocomplete="email" required></div>
-<div data-f="wpp"><label class="t" for="lf-wpp">WhatsApp</label><input id="lf-wpp" name="wpp" type="tel" autocomplete="tel" placeholder="+1 555 123 4567" required></div>
-<fieldset data-f="people"><legend>How many people will be trained?</legend><div class="chips"><label><input type="radio" name="people" value="Up to 15" required><span>Up to 15</span></label><label><input type="radio" name="people" value="16 to 50"><span>16 to 50</span></label><label><input type="radio" name="people" value="51 to 200"><span>51 to 200</span></label><label><input type="radio" name="people" value="More than 200"><span>More than 200</span></label></div></fieldset>
-<fieldset data-f="mode"><legend>Format</legend><div class="chips"><label><input type="radio" name="mode" value="Online" required><span>Online</span></label><label><input type="radio" name="mode" value="In person"><span>In person</span></label></div></fieldset>
-<fieldset data-f="where" id="lf-whereBox" hidden><legend>Where?</legend><div class="chips"><label><input type="radio" name="where" value="São Paulo area" required><span>São Paulo area</span></label><label><input type="radio" name="where" value="Another city or country"><span>Another city or country</span></label></div>
-<input id="lf-other" name="other" type="text" placeholder="Which city/country?" aria-label="Which city/country?" hidden style="margin-top:8px"></fieldset>
-<fieldset data-f="need"><legend>What do you need?</legend><div class="chips col"><label><input type="radio" name="need" value="Generative AI (ChatGPT, Copilot, Claude, etc.)" required><span>Generative AI (ChatGPT, Copilot, Claude, etc.)</span></label><label><input type="radio" name="need" value="Microsoft 365 (Outlook, Teams, Excel, etc.)"><span>Microsoft 365 (Outlook, Teams, Excel, etc.)</span></label><label><input type="radio" name="need" value="Rolling out or adopting a new tool (CRM, internal systems, etc.)"><span>Rolling out or adopting a new tool (CRM, internal systems, etc.)</span></label><label><input type="radio" name="need" value="Not sure yet, let's talk"><span>Not sure yet, let's talk</span></label></div></fieldset>
-<fieldset data-f="urg"><legend>How urgent is it?</legend><div class="chips"><label><input type="radio" name="urg" value="Urgent (this month)" required><span>Urgent (this month)</span></label><label><input type="radio" name="urg" value="Within 3 months"><span>Within 3 months</span></label><label><input type="radio" name="urg" value="Flexible"><span>Flexible</span></label></div></fieldset>
-<label class="consent" data-f="consent"><input type="checkbox" name="consent" required><span>I agree that Sapio may use this information to contact me about my request.</span></label>
-<p class="err" id="lf-err" role="alert" hidden>Please fill in the highlighted fields.</p>
-<button type="submit">Let's talk</button>
-</form>
-<p class="lf-alt">Prefer to go straight to chat? <a href="https://wa.me/5511974134748?text=Hi%20Laryssa!%20I%20found%20Sapio%27s%20website%20and%20would%20like%20to%20talk%20about%20training%20for%20my%20team.">Message on WhatsApp</a></p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center">
+<a href="contact.html" style="display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; width: 270px; max-width: 100%; height: 56px; text-decoration: none; font-size: 16px; font-weight: 600; border-radius: 4px; background: #FFFFFF; color: #0E0E0E">Book a call</a>
+<a href="https://wa.me/5511974134748?text=Hi%20Laryssa!%20I%20found%20Sapio%27s%20website%20and%20would%20like%20to%20talk%20about%20training%20for%20my%20team." style="display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; width: 270px; max-width: 100%; height: 56px; text-decoration: none; font-size: 16px; font-weight: 600; border-radius: 4px; border: 1px solid #4D4D4D; color: #FFFFFF">Message on WhatsApp</a>
+</div>
 </div>
 </section>
 

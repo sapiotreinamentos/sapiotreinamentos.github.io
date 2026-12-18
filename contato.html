@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<title>Agendar uma conversa · Sapio</title>
+<link rel="alternate" hreflang="pt-BR" href="contato.html"><link rel="alternate" hreflang="es" href="contacto.html"><link rel="alternate" hreflang="en" href="contact.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&amp;family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}body{margin:0;background:#0E0E0E}section[id]{scroll-margin-top:0}.mmenu:not(.open){display:none !important}
+a{color:#0E0E0E}a:hover{color:#FF004D}
+.serif{font-family:"Dream Avenue","Bodoni Moda",Georgia,serif;font-weight:400}
+h1,h2{text-wrap:balance}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.btn-dark:hover{background:#2B2B2B !important;color:#FFFFFF !important}
+.btn-line:hover{border-color:#0E0E0E !important;color:#0E0E0E !important}
+.steps>div:nth-child(1){margin-top:120px}.steps>div:nth-child(2){margin-top:80px}.steps>div:nth-child(3){margin-top:40px}.steps>div{border-bottom-left-radius:0 !important;border-bottom-right-radius:0 !important}
+.show-sm{display:none !important}
+.foot{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px}
+@media (max-width:720px){.lang-btn{border-color:transparent !important;padding:0 6px !important;gap:4px !important;height:44px !important;margin-right:-6px}.lang-btn .lang-code{display:none}.lang-btn svg:first-of-type{width:22px;height:15px}.head{display:grid !important;grid-template-columns:1fr auto 1fr;gap:8px !important}.head-left{display:contents !important}.burger{justify-self:start;transform:translateY(6px)}.head-logo{justify-self:center}.head-right{justify-self:end;transform:translateY(6px)}.hero{padding-top:40px !important}.about{flex-direction:column !important;align-items:stretch !important;gap:20px !important}.about-text{display:contents !important}.about-label{order:1}.about-name{order:2}.about-photo{order:3;width:100% !important;height:auto !important;flex:none !important}.about-text>*{order:4}.about-text>.about-label{order:1}.about-text>.about-name{order:2}.show-sm{display:flex !important}.hero-title{font-size:36px !important;line-height:1.1 !important}.hero-sub{font-size:17px !important;line-height:1.6 !important}h1,h2,h3,p{width:auto !important;max-width:100% !important}section{padding-top:64px !important;padding-bottom:64px !important}#sobre img{width:100% !important;height:auto !important;flex-basis:auto !important}#topo>.wrap>p:first-child{font-size:11px !important;letter-spacing:0.08em !important}.steps>div{margin-top:0 !important}.wrap{padding:0 20px}.hide-sm{display:none !important}.foot{grid-template-columns:1fr;justify-items:center;text-align:center}.foot>*{justify-self:center !important}}
+.lf{width:100%;max-width:640px;box-sizing:border-box;background:#FFFFFF;color:#0E0E0E;border-radius:12px;padding:32px;text-align:left;display:flex;flex-direction:column;gap:22px}
+.lf label.t,.lf legend{display:block;font-size:14px;font-weight:600;margin:0 0 8px;padding:0}
+.lf fieldset{border:0;margin:0;padding:0;min-width:0}
+.lf input[type=text],.lf input[type=email],.lf input[type=tel]{width:100%;box-sizing:border-box;height:48px;padding:0 14px;border:1px solid #D9D9D9;border-radius:6px;font:inherit;font-size:16px;color:#0E0E0E;background:#FFFFFF}
+.lf input:focus{outline:2px solid #0E0E0E;outline-offset:1px;border-color:#0E0E0E}
+.lf .chips{display:flex;flex-wrap:wrap;gap:8px}
+.lf .chips label{position:relative;cursor:pointer}
+.lf .chips input{position:absolute;opacity:0;width:1px;height:1px}
+.lf .chips span{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;box-sizing:border-box;border:1px solid #D9D9D9;border-radius:6px;font-size:15px;line-height:1.3;background:#FFFFFF}
+.lf .chips.col{flex-direction:column}.lf .chips.col label,.lf .chips.col span{width:100%}
+.lf .chips input:checked+span{background:#0E0E0E;color:#FFFFFF;border-color:#0E0E0E}
+.lf .chips input:focus-visible+span{outline:2px solid #FF004D;outline-offset:2px}
+.lf .bad input[type=text],.lf .bad input[type=email],.lf .bad input[type=tel],.lf .bad .chips span{border-color:#FF004D}
+.lf .consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.5;color:#6B6B6B;cursor:pointer}
+.lf .consent input{width:20px;height:20px;margin:1px 0 0;accent-color:#0E0E0E;flex:none}
+.lf .consent.bad{color:#FF004D}
+.lf button{height:56px;border:0;border-radius:4px;background:#0E0E0E;color:#FFFFFF;font:inherit;font-size:16px;font-weight:600;cursor:pointer}
+.lf button:hover{background:#2B2B2B}
+.lf .err{margin:0;color:#FF004D;font-size:14px;font-weight:600}
+.lf-alt{margin:0;font-size:15px;color:#A6A6A6}.lf-alt a{color:#FFFFFF;font-weight:600}.lf-alt a:hover{color:#FF004D}
+@media (max-width:720px){.lf{padding:22px 18px;gap:20px}}
+</style>
+</head>
+<body>
+<div style="font-family: Montserrat, system-ui, sans-serif; color: #0E0E0E; background: #FFFFFF; width: 100%; min-height: 100vh; display: flex; flex-direction: column">
+
+<header style="border-bottom: 1px solid #D9D9D9">
+<div class="wrap head" style="display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 80px">
+<div class="head-left" style="display: flex; align-items: center; gap: 8px"><button type="button" class="show-sm burger" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" style="width: 44px; height: 44px; align-items: center; justify-content: center; background: none; border: none; padding: 0; margin-left: -10px; cursor: pointer"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0E0E0E" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button><a class="head-logo" href="index.html" aria-label="Sapio, início" style="display: flex; align-items: center"><img src="img/logo-preto.png" alt="SAPIO" style="height: 40px; width: auto; display: block"></a></div>
+<nav aria-label="Principal" class="hide-sm" style="display: flex; gap: 32px; font-size: 15px; font-weight: 500">
+<a href="index.html#como" style="text-decoration: none">Como trabalhamos</a>
+<a href="index.html#servicos" style="text-decoration: none">Serviços</a>
+<a href="index.html#sobre" style="text-decoration: none">Sobre</a>
+<a href="#contato" style="text-decoration: none">Contato</a>
+</nav>
+<div class="head-right" style="display: flex; align-items: center; gap: 12px">
+<a href="#contato" class="btn-dark hide-sm" style="background: #0E0E0E; color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 600; padding: 12px 20px; border-radius: 4px; white-space: nowrap">Agendar uma conversa</a>
+<div style="position: relative">
+<button type="button" class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Idioma: Português" style="display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 12px; background: #FFFFFF; border: 1px solid #D9D9D9; border-radius: 4px; cursor: pointer; font-family: inherit; font-size: 14px; font-weight: 600; color: #0E0E0E"><svg aria-hidden="true" width="22" height="15" viewBox="0 0 20 14" style="display: block; border-radius: 2px; box-shadow: 0 0 0 1px #D9D9D9; flex: none"><rect width="20" height="14" fill="#009C3B"></rect><path d="M10 2L18 7L10 12L2 7Z" fill="#FFDF00"></path><circle cx="10" cy="7" r="2.8" fill="#002776"></circle></svg><span class="lang-code">PT</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#6B6B6B" stroke-width="2"><path d="M6 9l6 6 6-6"></path></svg></button>
+<ul id="langMenu" hidden role="listbox" aria-label="Escolha o idioma" style="position: absolute; right: 0; top: 52px; z-index: 20; list-style: none; margin: 0; padding: 6px; background: #FFFFFF; border: 1px solid #D9D9D9; border-radius: 8px; box-shadow: 0 8px 24px rgba(14,14,14,0.12); min-width: 180px">
+<li><a href="contato.html" role="option" aria-selected="true" style="text-decoration: none; box-sizing: border-box; display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 0 12px; background: #F5F5F5; border: none; border-radius: 6px; cursor: pointer; font-family: inherit; font-size: 15px; color: #0E0E0E; text-align: left"><svg aria-hidden="true" width="22" height="15" viewBox="0 0 20 14" style="display: block; border-radius: 2px; box-shadow: 0 0 0 1px #D9D9D9; flex: none"><rect width="20" height="14" fill="#009C3B"></rect><path d="M10 2L18 7L10 12L2 7Z" fill="#FFDF00"></path><circle cx="10" cy="7" r="2.8" fill="#002776"></circle></svg><span>Português</span></a></li>
+<li><a href="contacto.html" role="option" aria-selected="false" style="text-decoration: none; box-sizing: border-box; display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 0 12px; background: #FFFFFF; border: none; border-radius: 6px; cursor: pointer; font-family: inherit; font-size: 15px; color: #0E0E0E; text-align: left"><svg aria-hidden="true" width="22" height="15" viewBox="0 0 20 14" style="display: block; border-radius: 2px; box-shadow: 0 0 0 1px #D9D9D9; flex: none"><rect width="20" height="14" fill="#C60B1E"></rect><rect y="3.5" width="20" height="7" fill="#FFC400"></rect></svg><span>Español</span></a></li>
+<li><a href="contact.html" role="option" aria-selected="false" style="text-decoration: none; box-sizing: border-box; display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 0 12px; background: #FFFFFF; border: none; border-radius: 6px; cursor: pointer; font-family: inherit; font-size: 15px; color: #0E0E0E; text-align: left"><svg aria-hidden="true" width="22" height="15" viewBox="0 0 20 14" style="display: block; border-radius: 2px; box-shadow: 0 0 0 1px #D9D9D9; flex: none"><rect width="20" height="14" fill="#FFFFFF"></rect><path d="M0 0h20v1.08H0zM0 2.15h20v1.08H0zM0 4.31h20v1.08H0zM0 6.46h20v1.08H0zM0 8.62h20v1.08H0zM0 10.77h20v1.08H0zM0 12.92h20V14H0z" fill="#B22234"></path><rect width="8.5" height="7.54" fill="#3C3B6E"></rect></svg><span>English</span></a></li>
+
+</ul>
+</div>
+</div>
+</div>
+
+<nav id="mobileMenu" aria-label="Menu" class="show-sm mmenu" style="flex-direction: column; background: #FFFFFF; border-top: 1px solid #D9D9D9"><a href="index.html#como" style="text-decoration: none; display: flex; align-items: center; min-height: 48px; padding: 0 20px; font-size: 17px; font-weight: 500; border-top: 1px solid #EDEDED">Como trabalhamos</a><a href="index.html#servicos" style="text-decoration: none; display: flex; align-items: center; min-height: 48px; padding: 0 20px; font-size: 17px; font-weight: 500; border-top: 1px solid #EDEDED">Serviços</a><a href="index.html#sobre" style="text-decoration: none; display: flex; align-items: center; min-height: 48px; padding: 0 20px; font-size: 17px; font-weight: 500; border-top: 1px solid #EDEDED">Sobre</a><a href="#contato" style="text-decoration: none; display: flex; align-items: center; min-height: 48px; padding: 0 20px; font-size: 17px; font-weight: 500; border-top: 1px solid #EDEDED">Contato</a></nav>
+</header>
+
+<section id="contato" style="padding: 64px 0 96px; background: #0E0E0E; color: #FFFFFF; flex: 1 0 auto; display: flex; align-items: center">
+<div class="wrap" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px">
+<svg aria-hidden="true" width="48" height="48" viewBox="0 0 64 64"><path d="M32 0L42.1823 21.8177L64 32L42.1823 42.1823L32 64L21.8177 42.1823L0 32L21.8177 21.8177L32 0Z" fill="#FF004D"></path></svg>
+<h2 class="serif" style="margin: 0; font-size: clamp(40px, 6vw, 72px); line-height: 1.05; max-width: 900px">Vamos fazer a sua equipe <span style="color: #FF004D"><i>usar de verdade</i></span>?</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #A6A6A6; max-width: 600px">Conte para nós o que sua equipe precisa. Em 30 minutos, definimos juntos o próximo passo.</p>
+<form id="leadForm" class="lf" novalidate>
+<div data-f="name"><label class="t" for="lf-name">Nome / Empresa</label><input id="lf-name" name="name" type="text" autocomplete="name" required></div>
+<div data-f="email"><label class="t" for="lf-email">E-mail</label><input id="lf-email" name="email" type="email" autocomplete="email" required></div>
+<div data-f="wpp"><label class="t" for="lf-wpp">WhatsApp</label><input id="lf-wpp" name="wpp" type="tel" autocomplete="tel" placeholder="(11) 99999-9999" required></div>
+<fieldset data-f="people"><legend>Quantas pessoas serão treinadas?</legend><div class="chips"><label><input type="radio" name="people" value="Até 15" required><span>Até 15</span></label><label><input type="radio" name="people" value="16 a 50"><span>16 a 50</span></label><label><input type="radio" name="people" value="51 a 200"><span>51 a 200</span></label><label><input type="radio" name="people" value="Mais de 200"><span>Mais de 200</span></label></div></fieldset>
+<fieldset data-f="mode"><legend>Modalidade</legend><div class="chips"><label><input type="radio" name="mode" value="Online" required><span>Online</span></label><label><input type="radio" name="mode" value="Presencial"><span>Presencial</span></label></div></fieldset>
+<fieldset data-f="where" id="lf-whereBox" hidden><legend>Onde?</legend><div class="chips"><label><input type="radio" name="where" value="São Paulo e região" required><span>São Paulo e região</span></label><label><input type="radio" name="where" value="Outra cidade ou país"><span>Outra cidade ou país</span></label></div>
+<input id="lf-other" name="other" type="text" placeholder="Qual cidade/país?" aria-label="Qual cidade/país?" hidden style="margin-top:8px"></fieldset>
+<fieldset data-f="need"><legend>Do que você precisa?</legend><div class="chips col"><label><input type="radio" name="need" value="IA generativa (ChatGPT, Copilot, Claude etc.)" required><span>IA generativa (ChatGPT, Copilot, Claude etc.)</span></label><label><input type="radio" name="need" value="Microsoft 365 (Outlook, Teams, Excel etc.)"><span>Microsoft 365 (Outlook, Teams, Excel etc.)</span></label><label><input type="radio" name="need" value="Implantação ou adoção de uma nova ferramenta (CRM, sistemas internos etc.)"><span>Implantação ou adoção de uma nova ferramenta (CRM, sistemas internos etc.)</span></label><label><input type="radio" name="need" value="Ainda não sei, quero conversar"><span>Ainda não sei, quero conversar</span></label></div></fieldset>
+<fieldset data-f="urg"><legend>Qual o seu nível de urgência?</legend><div class="chips"><label><input type="radio" name="urg" value="Urgente (este mês)" required><span>Urgente (este mês)</span></label><label><input type="radio" name="urg" value="Nos próximos 3 meses"><span>Nos próximos 3 meses</span></label><label><input type="radio" name="urg" value="Flexível"><span>Flexível</span></label></div></fieldset>
+<label class="consent" data-f="consent"><input type="checkbox" name="consent" required><span>Concordo que a Sapio use esses dados para entrar em contato sobre a minha solicitação.</span></label>
+<p class="err" id="lf-err" role="alert" hidden>Preencha os campos destacados.</p>
+<button type="submit">Quero conversar</button>
+</form>
+<p class="lf-alt">Prefere ir direto? <a href="https://wa.me/5511974134748?text=Ol%C3%A1%2C%20Laryssa!%20Vim%20pelo%20site%20da%20Sapio%20e%20quero%20conversar%20sobre%20treinamento%20para%20a%20minha%20equipe.">Chamar no WhatsApp</a></p>
+</div>
+</section>
+
+<footer style="background: #0E0E0E; color: #A6A6A6; border-top: 1px solid #2E2E2E">
+<div class="wrap foot" style="padding-top: 32px; padding-bottom: 32px; font-size: 14px">
+<img src="img/logo-branco.png" alt="SAPIO" style="height: 36px; width: auto; display: block; justify-self: start">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 4px; line-height: 1.5">
+<p style="margin: 0">Sapio Treinamentos e Projetos Instrucionais · CNPJ 37.457.085/0001-41</p>
+<p style="margin: 0">Av. Paulista, 726, Sala 1202 — Bela Vista, São Paulo/SP, CEP 01310-910</p>
+<p style="margin: 0">Todos os direitos reservados.</p>
+</div>
+<div style="justify-self: end; display: flex; gap: 12px; align-items: center"><a href="https://www.linkedin.com/in/laryssamatos/" aria-label="LinkedIn da Laryssa Matos" style="display: flex"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><rect width="24" height="24" rx="4" fill="#0A66C2"></rect><path d="M7 10h2.6v7.5H7zM8.3 6.2a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM11.2 10h2.5v1.1c.4-.7 1.3-1.3 2.6-1.3 2.4 0 2.9 1.5 2.9 3.5v4.2h-2.6v-3.7c0-.9 0-2-1.3-2s-1.5 1-1.5 2v3.7h-2.6z" fill="#FFFFFF"></path></svg></a><a href="https://wa.me/5511974134748?text=Ol%C3%A1%2C%20Laryssa!%20Vim%20pelo%20site%20da%20Sapio%20e%20quero%20conversar%20sobre%20treinamento%20para%20a%20minha%20equipe." aria-label="WhatsApp da Sapio" style="display: flex"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><rect width="24" height="24" rx="4" fill="#25D366"></rect><path d="M12 5.5a6.5 6.5 0 0 0-5.6 9.8L5.5 18.5l3.3-.9A6.5 6.5 0 1 0 12 5.5z" fill="none" stroke="#FFFFFF" stroke-width="1.4"></path><path d="M9.6 9.2c.2-.4.5-.4.7-.4h.4c.1 0 .3 0 .4.3l.6 1.4c0 .1 0 .3-.1.4l-.4.5c-.1.1-.1.3 0 .4.5.9 1.2 1.5 2.1 2 .1.1.3.1.4 0l.5-.6c.1-.1.3-.2.4-.1l1.4.7c.2.1.2.2.2.3 0 .4-.2 1-.7 1.3-.5.3-1.2.4-2.4-.1-1.6-.7-2.8-2.1-3.3-3.2-.5-1-.4-1.6-.2-2z" fill="#FFFFFF"></path></svg></a></div>
+</div>
+</footer>
+
+</div>
+<script>
+(function(){var lb=document.getElementById('langBtn'),lm=document.getElementById('langMenu'),mb=document.getElementById('menuBtn'),mm=document.getElementById('mobileMenu');
+function setLang(o){lm.hidden=!o;lb.setAttribute('aria-expanded',o)}
+function setMenu(o){mm.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)}
+lb.addEventListener('click',function(e){e.stopPropagation();setLang(lm.hidden);setMenu(false)});
+mb.addEventListener('click',function(e){e.stopPropagation();setMenu(!mm.classList.contains('open'));setLang(false)});
+mm.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+document.addEventListener('click',function(e){if(!lm.contains(e.target))setLang(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){setLang(false);setMenu(false)}});
+})();
+</script><script>
+(function(){var C={"msg": ["Olá, Laryssa! Vim pelo site da Sapio.", "Sou {name}.", "E-mail: {email} · WhatsApp: {wpp}", "Treinamento para {people} pessoas, {mode}.", "Preciso de: {need}.", "Urgência: {urg}."], "on": "online", "pres": "presencial em {where}", "other_idx": "Outra cidade ou país", "pres_label": "Presencial"},SHEET_URL='';var f=document.getElementById('leadForm');if(!f)return;
+var wb=document.getElementById('lf-whereBox'),ot=document.getElementById('lf-other'),er=document.getElementById('lf-err');
+function v(n){var e=f.elements[n];return e?(e.value||'').trim():''}
+f.addEventListener('change',function(){var p=v('mode')===C.pres_label;wb.hidden=!p;var o=p&&v('where')===C.other_idx;ot.hidden=!o;
+f.querySelectorAll('.bad').forEach(function(x){if(x.querySelector('input:checked')||(x.querySelector('input[type=text],input[type=email],input[type=tel]')&&x.querySelector('input').value.trim()))x.classList.remove('bad')})});
+f.addEventListener('submit',function(e){e.preventDefault();var bad=[];
+['name','wpp','people','mode','need','urg'].forEach(function(n){if(!v(n))bad.push(n)});
+if(!/^\S+@\S+\.\S+$/.test(v('email')))bad.push('email');
+var pres=v('mode')===C.pres_label;if(pres&&!v('where'))bad.push('where');
+var where=v('where')===C.other_idx?(v('other')||C.other_idx):v('where');if(pres&&v('where')===C.other_idx&&!v('other'))bad.push('where');
+if(!f.elements.consent.checked)bad.push('consent');
+f.querySelectorAll('[data-f]').forEach(function(x){x.classList.toggle('bad',bad.indexOf(x.getAttribute('data-f'))>-1)});
+if(bad.length){er.hidden=false;var first=f.querySelector('[data-f="'+bad[0]+'"]');first&&first.scrollIntoView({behavior:'smooth',block:'center'});return}
+er.hidden=true;var d={name:v('name'),email:v('email'),wpp:v('wpp'),people:v('people').charAt(0).toLowerCase()+v('people').slice(1),mode:pres?C.pres.replace('{where}',where):C.on,need:v('need'),urg:v('urg')};
+var txt=C.msg.map(function(l){return l.replace(/\{(\w+)\}/g,function(_,k){return d[k]})}).join('\n');
+if(SHEET_URL){try{fetch(SHEET_URL,{method:'POST',mode:'no-cors',keepalive:true,body:JSON.stringify(Object.assign({lang:document.documentElement.lang,page:location.pathname},d))})}catch(_){}}
+window.location.href='https://wa.me/5511974134748?text='+encodeURIComponent(txt)});
+})();
+</script>
+</body>
+</html>
