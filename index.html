@@ -23,6 +23,27 @@ h1,h2{text-wrap:balance}
 .show-sm{display:none !important}
 .foot{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px}
 @media (max-width:720px){.lang-btn{border-color:transparent !important;padding:0 6px !important;gap:4px !important;height:44px !important;margin-right:-6px}.lang-btn .lang-code{display:none}.lang-btn svg:first-of-type{width:22px;height:15px}.head{display:grid !important;grid-template-columns:1fr auto 1fr;gap:8px !important}.head-left{display:contents !important}.burger{justify-self:start;transform:translateY(6px)}.head-logo{justify-self:center}.head-right{justify-self:end;transform:translateY(6px)}.hero{padding-top:40px !important}.about{flex-direction:column !important;align-items:stretch !important;gap:20px !important}.about-text{display:contents !important}.about-label{order:1}.about-name{order:2}.about-photo{order:3;width:100% !important;height:auto !important;flex:none !important}.about-text>*{order:4}.about-text>.about-label{order:1}.about-text>.about-name{order:2}.show-sm{display:flex !important}.hero-title{font-size:36px !important;line-height:1.1 !important}.hero-sub{font-size:17px !important;line-height:1.6 !important}h1,h2,h3,p{width:auto !important;max-width:100% !important}section{padding-top:64px !important;padding-bottom:64px !important}#sobre img{width:100% !important;height:auto !important;flex-basis:auto !important}#topo>.wrap>p:first-child{font-size:11px !important;letter-spacing:0.08em !important}.steps>div{margin-top:0 !important}.wrap{padding:0 20px}.hide-sm{display:none !important}.foot{grid-template-columns:1fr;justify-items:center;text-align:center}.foot>*{justify-self:center !important}}
+.lf{width:100%;max-width:640px;box-sizing:border-box;background:#FFFFFF;color:#0E0E0E;border-radius:12px;padding:32px;text-align:left;display:flex;flex-direction:column;gap:22px}
+.lf label.t,.lf legend{display:block;font-size:14px;font-weight:600;margin:0 0 8px;padding:0}
+.lf fieldset{border:0;margin:0;padding:0;min-width:0}
+.lf input[type=text],.lf input[type=email],.lf input[type=tel]{width:100%;box-sizing:border-box;height:48px;padding:0 14px;border:1px solid #D9D9D9;border-radius:6px;font:inherit;font-size:16px;color:#0E0E0E;background:#FFFFFF}
+.lf input:focus{outline:2px solid #0E0E0E;outline-offset:1px;border-color:#0E0E0E}
+.lf .chips{display:flex;flex-wrap:wrap;gap:8px}
+.lf .chips label{position:relative;cursor:pointer}
+.lf .chips input{position:absolute;opacity:0;width:1px;height:1px}
+.lf .chips span{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;box-sizing:border-box;border:1px solid #D9D9D9;border-radius:6px;font-size:15px;line-height:1.3;background:#FFFFFF}
+.lf .chips.col{flex-direction:column}.lf .chips.col label,.lf .chips.col span{width:100%}
+.lf .chips input:checked+span{background:#0E0E0E;color:#FFFFFF;border-color:#0E0E0E}
+.lf .chips input:focus-visible+span{outline:2px solid #FF004D;outline-offset:2px}
+.lf .bad input[type=text],.lf .bad input[type=email],.lf .bad input[type=tel],.lf .bad .chips span{border-color:#FF004D}
+.lf .consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.5;color:#6B6B6B;cursor:pointer}
+.lf .consent input{width:20px;height:20px;margin:1px 0 0;accent-color:#0E0E0E;flex:none}
+.lf .consent.bad{color:#FF004D}
+.lf button{height:56px;border:0;border-radius:4px;background:#0E0E0E;color:#FFFFFF;font:inherit;font-size:16px;font-weight:600;cursor:pointer}
+.lf button:hover{background:#2B2B2B}
+.lf .err{margin:0;color:#FF004D;font-size:14px;font-weight:600}
+.lf-alt{margin:0;font-size:15px;color:#A6A6A6}.lf-alt a{color:#FFFFFF;font-weight:600}.lf-alt a:hover{color:#FF004D}
+@media (max-width:720px){.lf{padding:22px 18px;gap:20px}}
 </style>
 </head>
 <body>
@@ -192,10 +213,21 @@ TREINAMENTOS · ADOÇÃO DE TECNOLOGIA · DESIGN INSTRUCIONAL</p>
 <svg aria-hidden="true" width="48" height="48" viewBox="0 0 64 64"><path d="M32 0L42.1823 21.8177L64 32L42.1823 42.1823L32 64L21.8177 42.1823L0 32L21.8177 21.8177L32 0Z" fill="#FF004D"></path></svg>
 <h2 class="serif" style="margin: 0; font-size: clamp(40px, 6vw, 72px); line-height: 1.05; max-width: 900px">Vamos fazer a sua equipe <span style="color: #FF004D"><i>usar de verdade</i></span>?</h2>
 <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #A6A6A6; max-width: 600px">Conte para nós o que sua equipe precisa. Em 30 minutos, definimos juntos o próximo passo.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center">
-<a href="https://wa.me/5511974134748?text=Ol%C3%A1%2C%20Laryssa!%20Quero%20agendar%20uma%20conversa%20sobre%20treinamento%20para%20a%20minha%20equipe." style="display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; width: 270px; max-width: 100%; height: 56px; text-decoration: none; font-size: 16px; font-weight: 600; border-radius: 4px; background: #FFFFFF; color: #0E0E0E">Agendar uma conversa</a>
-<a href="https://wa.me/5511974134748?text=Ol%C3%A1%2C%20Laryssa!%20Vim%20pelo%20site%20da%20Sapio%20e%20quero%20conversar%20sobre%20treinamento%20para%20a%20minha%20equipe." style="display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; width: 270px; max-width: 100%; height: 56px; text-decoration: none; font-size: 16px; font-weight: 600; border-radius: 4px; border: 1px solid #4D4D4D; color: #FFFFFF">Chamar no WhatsApp</a>
-</div>
+<form id="leadForm" class="lf" novalidate>
+<div data-f="name"><label class="t" for="lf-name">Nome / Empresa</label><input id="lf-name" name="name" type="text" autocomplete="name" required></div>
+<div data-f="email"><label class="t" for="lf-email">E-mail</label><input id="lf-email" name="email" type="email" autocomplete="email" required></div>
+<div data-f="wpp"><label class="t" for="lf-wpp">WhatsApp</label><input id="lf-wpp" name="wpp" type="tel" autocomplete="tel" placeholder="(11) 99999-9999" required></div>
+<fieldset data-f="people"><legend>Quantas pessoas serão treinadas?</legend><div class="chips"><label><input type="radio" name="people" value="Até 15" required><span>Até 15</span></label><label><input type="radio" name="people" value="16 a 50"><span>16 a 50</span></label><label><input type="radio" name="people" value="51 a 200"><span>51 a 200</span></label><label><input type="radio" name="people" value="Mais de 200"><span>Mais de 200</span></label></div></fieldset>
+<fieldset data-f="mode"><legend>Modalidade</legend><div class="chips"><label><input type="radio" name="mode" value="Online" required><span>Online</span></label><label><input type="radio" name="mode" value="Presencial"><span>Presencial</span></label></div></fieldset>
+<fieldset data-f="where" id="lf-whereBox" hidden><legend>Onde?</legend><div class="chips"><label><input type="radio" name="where" value="São Paulo e região" required><span>São Paulo e região</span></label><label><input type="radio" name="where" value="Outra cidade ou país"><span>Outra cidade ou país</span></label></div>
+<input id="lf-other" name="other" type="text" placeholder="Qual cidade/país?" aria-label="Qual cidade/país?" hidden style="margin-top:8px"></fieldset>
+<fieldset data-f="need"><legend>Do que você precisa?</legend><div class="chips col"><label><input type="radio" name="need" value="IA generativa (ChatGPT, Copilot, Claude etc.)" required><span>IA generativa (ChatGPT, Copilot, Claude etc.)</span></label><label><input type="radio" name="need" value="Microsoft 365 (Outlook, Teams, Excel etc.)"><span>Microsoft 365 (Outlook, Teams, Excel etc.)</span></label><label><input type="radio" name="need" value="Implantação ou adoção de uma nova ferramenta (CRM, sistemas internos etc.)"><span>Implantação ou adoção de uma nova ferramenta (CRM, sistemas internos etc.)</span></label><label><input type="radio" name="need" value="Ainda não sei, quero conversar"><span>Ainda não sei, quero conversar</span></label></div></fieldset>
+<fieldset data-f="urg"><legend>Qual o seu nível de urgência?</legend><div class="chips"><label><input type="radio" name="urg" value="Urgente (este mês)" required><span>Urgente (este mês)</span></label><label><input type="radio" name="urg" value="Nos próximos 3 meses"><span>Nos próximos 3 meses</span></label><label><input type="radio" name="urg" value="Flexível"><span>Flexível</span></label></div></fieldset>
+<label class="consent" data-f="consent"><input type="checkbox" name="consent" required><span>Concordo que a Sapio use esses dados para entrar em contato sobre a minha solicitação.</span></label>
+<p class="err" id="lf-err" role="alert" hidden>Preencha os campos destacados.</p>
+<button type="submit">Quero conversar</button>
+</form>
+<p class="lf-alt">Prefere ir direto? <a href="https://wa.me/5511974134748?text=Ol%C3%A1%2C%20Laryssa!%20Vim%20pelo%20site%20da%20Sapio%20e%20quero%20conversar%20sobre%20treinamento%20para%20a%20minha%20equipe.">Chamar no WhatsApp</a></p>
 </div>
 </section>
 
@@ -221,6 +253,25 @@ mb.addEventListener('click',function(e){e.stopPropagation();setMenu(!mm.classLis
 mm.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
 document.addEventListener('click',function(e){if(!lm.contains(e.target))setLang(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){setLang(false);setMenu(false)}});
+})();
+</script><script>
+(function(){var C={"msg": ["Olá, Laryssa! Vim pelo site da Sapio.", "Sou {name}.", "E-mail: {email} · WhatsApp: {wpp}", "Treinamento para {people} pessoas, {mode}.", "Preciso de: {need}.", "Urgência: {urg}."], "on": "online", "pres": "presencial em {where}", "other_idx": "Outra cidade ou país", "pres_label": "Presencial"},SHEET_URL='';var f=document.getElementById('leadForm');if(!f)return;
+var wb=document.getElementById('lf-whereBox'),ot=document.getElementById('lf-other'),er=document.getElementById('lf-err');
+function v(n){var e=f.elements[n];return e?(e.value||'').trim():''}
+f.addEventListener('change',function(){var p=v('mode')===C.pres_label;wb.hidden=!p;var o=p&&v('where')===C.other_idx;ot.hidden=!o;
+f.querySelectorAll('.bad').forEach(function(x){if(x.querySelector('input:checked')||(x.querySelector('input[type=text],input[type=email],input[type=tel]')&&x.querySelector('input').value.trim()))x.classList.remove('bad')})});
+f.addEventListener('submit',function(e){e.preventDefault();var bad=[];
+['name','wpp','people','mode','need','urg'].forEach(function(n){if(!v(n))bad.push(n)});
+if(!/^\S+@\S+\.\S+$/.test(v('email')))bad.push('email');
+var pres=v('mode')===C.pres_label;if(pres&&!v('where'))bad.push('where');
+var where=v('where')===C.other_idx?(v('other')||C.other_idx):v('where');if(pres&&v('where')===C.other_idx&&!v('other'))bad.push('where');
+if(!f.elements.consent.checked)bad.push('consent');
+f.querySelectorAll('[data-f]').forEach(function(x){x.classList.toggle('bad',bad.indexOf(x.getAttribute('data-f'))>-1)});
+if(bad.length){er.hidden=false;var first=f.querySelector('[data-f="'+bad[0]+'"]');first&&first.scrollIntoView({behavior:'smooth',block:'center'});return}
+er.hidden=true;var d={name:v('name'),email:v('email'),wpp:v('wpp'),people:v('people').charAt(0).toLowerCase()+v('people').slice(1),mode:pres?C.pres.replace('{where}',where):C.on,need:v('need'),urg:v('urg')};
+var txt=C.msg.map(function(l){return l.replace(/\{(\w+)\}/g,function(_,k){return d[k]})}).join('\n');
+if(SHEET_URL){try{fetch(SHEET_URL,{method:'POST',mode:'no-cors',keepalive:true,body:JSON.stringify(Object.assign({lang:document.documentElement.lang,page:location.pathname},d))})}catch(_){}}
+window.location.href='https://wa.me/5511974134748?text='+encodeURIComponent(txt)});
 })();
 </script>
 </body>
